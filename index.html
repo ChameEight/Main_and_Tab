@@ -3,7 +3,7 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>タブとメイン画像設定</title>
 <style>
 [hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:#f4f6f3;color:#27362d;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:1080px;margin:auto;padding:40px 24px}h1{font-size:28px;margin:8px 0 12px}p{line-height:1.8;color:#647269}.eyebrow{font-size:12px;letter-spacing:.15em;color:#278353;font-weight:700}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:28px 0}.card{background:white;border:1px solid #dce5dc;border-radius:20px;padding:24px;min-width:0}h2{font-size:19px;margin:0 0 8px}.badge{font-size:12px;color:#538062;background:#edf6ed;padding:5px 10px;border-radius:20px}.drop{margin:20px 0 12px;padding:18px;border:2px dashed #bdcebf;border-radius:12px;text-align:center;background:#fafcf9;cursor:pointer;width:100%;color:#4c6453;font-size:14px}.over{background:#dcf2e1;border-color:#28875a}.filename{font-size:12px;min-height:20px;overflow-wrap:anywhere;color:#6b756d}.toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:12px 0 6px}.seg{display:inline-flex;background:#edf2ed;padding:3px;border-radius:9px;gap:2px}.seg button{border:0;background:transparent;padding:5px 10px;font-size:12px;border-radius:7px;color:#4c6453;font-weight:600;display:inline-flex;align-items:center;gap:5px}.seg button:hover:not(:disabled){background:rgba(255,255,255,.6)}.seg button.active{background:#fff;color:#1f6e43;box-shadow:0 1px 3px rgba(0,0,0,.12)}.swatch{width:11px;height:11px;border-radius:50%;border:1px solid #9eb0a2;display:inline-block;flex:none}.swatch.check{background:repeating-conic-gradient(#cfd6d0 0 25%,#fff 0 50%) 0/8px 8px}.swatch.white{background:#fff}.swatch.black{background:#181a19}.workspace{display:flex;height:350px;background:#f1f3f0;border-radius:12px;margin:8px 0 12px;padding:20px;overflow:auto;position:relative}.stage{position:relative;flex:none;margin:auto;outline:2px solid #8da694;background:repeating-conic-gradient(#e5e9e5 0 25%,#fff 0 50%) 0/16px 16px;touch-action:none;overflow:hidden}.stage.bg-white{background:#ffffff}.stage.bg-black{background:#181a19}.stage.erasing{cursor:none}.stage.erasing .picture{cursor:none;outline-style:dashed}.stage.erasing .handle{display:none}.stage.hide-frame .picture{outline:none!important}.stage.hide-frame .handle{display:none}.stage.hide-frame .picture{cursor:default}.stage.pan-ready,.stage.pan-ready .picture{cursor:grab}.stage.panning,.stage.panning .picture{cursor:grabbing}.picture{position:absolute;cursor:move;touch-action:none;outline:1px solid #148958}.picture canvas{width:100%;height:100%;display:block;pointer-events:none;user-select:none}.eraser-cursor{position:absolute;border:1.5px solid #148958;box-shadow:0 0 0 1.5px rgba(255,255,255,.9);border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);z-index:5}.handle{position:absolute;width:12px;height:12px;background:#fff;border:2px solid #148958;border-radius:3px;transform:translate(-50%,-50%);z-index:3}.nw{left:0;top:0;cursor:nwse-resize}.n{left:50%;top:0;cursor:ns-resize}.ne{left:100%;top:0;cursor:nesw-resize}.e{left:100%;top:50%;cursor:ew-resize}.se{left:100%;top:100%;cursor:nwse-resize}.s{left:50%;top:100%;cursor:ns-resize}.sw{left:0;top:100%;cursor:nesw-resize}.w{left:0;top:50%;cursor:ew-resize}.empty{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#839087;font-size:13px;pointer-events:none}.eraser-panel{background:#f6faf6;border:1px solid #dce5dc;border-radius:10px;padding:10px 12px;margin:10px 0}.eraser-panel .row{margin:6px 0}.eraser-panel button{padding:6px 10px;font-size:12px}.eraser-panel button.active-tool{background:#247c4c;color:#fff;border-color:#247c4c}.eraser-hint{font-size:11px;color:#647269;margin:6px 0 0;line-height:1.5}.row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0}button{font:inherit;border:1px solid #d0dbd1;background:white;border-radius:8px;padding:9px 12px;cursor:pointer;color:#3c5343}button:hover:not(:disabled){background:#edf5ef}button:disabled{opacity:.4;cursor:default}.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.primary{background:#247c4c;color:white;border:0;padding:15px 28px;font-weight:700}.primary:hover:not(:disabled){background:#19643b}.secondary{border:2px solid #247c4c;color:#247c4c;padding:13px 20px;font-weight:700;background:#fff}label{font-size:13px}.size label{display:flex;gap:5px;align-items:center}.size input{width:72px;border:1px solid #cedacf;border-radius:6px;padding:7px}input[type=range]{flex:1;min-width:100px;accent-color:#247c4c}input[type=checkbox]{accent-color:#247c4c}.hint{font-size:12px;margin:8px 0}.footer{background:#e8f0e8;padding:24px;border-radius:16px}.footer p{font-size:13px;margin:12px 0 0}#status{min-height:24px;font-size:13px;margin-top:10px}.small{font-size:12px}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #82b9ec;outline-offset:3px}a{color:#247c4c}#fallback{display:flex;gap:20px;flex-wrap:wrap;margin-top:10px}@media(max-width:760px){.grid{grid-template-columns:1fr}main{padding:24px 14px}.card{padding:18px}h1{font-size:23px}}
-</style></head><body><main><div class="eyebrow">STAMP IMAGE STUDIO</div><h1>タブとメインを、ぴったりサイズに。</h1><p>タブ用に画像を追加した際、メイン用が未選択であれば同じ画像を自動で適用します。メイン用には別の画像を設定でき、後から上書きされることはありません。背景は透過PNGで書き出します。<br>画像の処理はこのブラウザ内で完結し、外部には送信しません。</p><div class="grid" id="editors"></div><div class="footer"><div class="actions"><button class="primary" id="download-all" disabled>2枚まとめてダウンロード</button><button class="secondary" id="download-tab" disabled>タブだけDL (tab.png)</button><button class="secondary" id="download-main" disabled>メインだけDL (main.png)</button></div><div id="status" role="status" aria-live="polite">画像を1枚以上追加してください。</div><div id="fallback"></div><p>「2枚まとめてダウンロード」を押すと tab.png → main.png の順に保存を開始します。ブラウザから「複数ファイルのダウンロード」の確認が出たら許可してください。保存されない場合は、表示される個別リンクからダウンロードできます。</p></div><p class="small">操作：「移動・サイズ」モードではドラッグで移動／ハンドルでサイズ変更／ホイールで拡大・縮小。「消しゴム」モードではクリックやドラッグで透過にでき、ホイールで表示拡大も可能です。背景の「透過・白・黒」は見え方確認用で、保存時は常に透過PNGになります。</p></main>
+</style></head><body><main><div class="eyebrow">STAMP IMAGE STUDIO</div><h1>タブとメインを、ぴったりサイズに。</h1><p>タブ用に画像を追加した際、メイン用が未選択であれば同じ画像を自動で適用します。メイン用には別の画像を設定でき、後から上書きされることはありません。背景は透過PNGで書き出します。<br>画像の処理はこのブラウザ内で完結し、外部には送信しません。</p><div class="grid" id="editors"></div><div class="footer"><div class="actions"><button class="primary" id="download-all" disabled>2枚まとめてダウンロード</button><button class="secondary" id="download-tab" disabled>タブだけDL (tab.png)</button><button class="secondary" id="download-main" disabled>メインだけDL (main.png)</button></div><div id="status" role="status" aria-live="polite">画像を1枚以上追加してください。</div><div id="fallback"></div><p>スマホ・タブレットの場合は共有メニューが開き、写真アプリやファイルへの保存・共有ができます。PCの場合は「2枚まとめてダウンロード」を押すと tab.png → main.png の順に保存を開始します。保存されない場合は、表示される個別リンクからダウンロードできます。</p></div><p class="small">操作：「移動・サイズ」モードではドラッグで移動／ハンドルでサイズ変更／ホイールで拡大・縮小。「消しゴム」モードではクリックやドラッグで透過にでき、ホイールで表示拡大も可能です。背景の「透過・白・黒」は見え方確認用で、保存時は常に透過PNGになります。</p></main>
 <script>
 'use strict';
 const configs=[{id:'tab',title:'タブ設定用',w:96,h:74},{id:'main',title:'メイン設定用',w:240,h:240}],editors=[],status=document.querySelector('#status'),dlAll=document.querySelector('#download-all'),dlTab=document.querySelector('#download-tab'),dlMain=document.querySelector('#download-main'),fallback=document.querySelector('#fallback');let urls=[],busy=false,activeEditor=null,spacePressed=false;
@@ -53,8 +53,66 @@ window.addEventListener('keydown',e=>{const tag=e.target?.tagName;const isTextIn
 window.addEventListener('keyup',e=>{if(e.code==='Space'&&spacePressed){spacePressed=false;editors.forEach(ed=>ed.updateStageCursorClass());}});
 window.addEventListener('blur',()=>{if(spacePressed){spacePressed=false;editors.forEach(ed=>ed.updateStageCursorClass());}});
 window.addEventListener('dragover',e=>e.preventDefault());window.addEventListener('drop',e=>e.preventDefault());
-async function downloadTargets(targets){if(busy||!targets.length)return;invalidate();busy=true;updateButtons();try{const blobs=await Promise.all(targets.map(s=>s.export()));for(let i=0;i<blobs.length;i++){const url=URL.createObjectURL(blobs[i]);urls.push(url);const a=document.createElement('a');a.href=url;a.download=targets[i].id+'.png';a.textContent=a.download+' を個別に保存';fallback.append(a);}for(const a of fallback.children){a.click();if(fallback.children.length>1)await new Promise(r=>setTimeout(r,350));}status.textContent=(targets.length===1?targets[0].id+'.png':targets.length+'枚のPNG')+'の保存を開始しました。保存できない場合は下のリンクをご利用ください。';}catch(e){status.textContent='書き出しに失敗しました。画像を入れ直してお試しください。';}finally{busy=false;updateButtons();}}
+
+async function triggerFallbackDownload(targets){
+  for(const a of fallback.children){
+    a.click();
+    if(fallback.children.length>1)await new Promise(r=>setTimeout(r,350));
+  }
+  status.textContent=(targets.length===1?targets[0].id+'.png':targets.length+'枚のPNG')+'の保存を開始しました。保存できない場合は下のリンクをご利用ください。';
+}
+
+async function downloadTargets(targets){
+  if(busy||!targets.length)return;
+  invalidate();
+  busy=true;
+  updateButtons();
+  try{
+    const blobs=await Promise.all(targets.map(s=>s.export()));
+    const files=blobs.map((blob,i)=>new File([blob],targets[i].id+'.png',{type:'image/png'}));
+
+    for(let i=0;i<blobs.length;i++){
+      const url=URL.createObjectURL(blobs[i]);
+      urls.push(url);
+      const a=document.createElement('a');
+      a.href=url;
+      a.download=targets[i].id+'.png';
+      a.textContent=a.download+' を個別に保存';
+      fallback.append(a);
+    }
+
+    // スマホ・タブレットからのアクセスか判定する（iPadOSのデスクトップ表示にも対応）
+    const isMobile=/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+
+    // スマホ・タブレットの場合のみ共有メニューを開く
+    if(isMobile&&navigator.canShare&&navigator.canShare({files})){
+      try{
+        await navigator.share({
+          files,
+          title:targets.length===1?targets[0].id+'.png':'スタンプ画像 (tab.png / main.png)'
+        });
+        status.textContent=(targets.length===1?targets[0].id+'.png':targets.length+'枚のPNG')+'の共有メニューを開きました。';
+      }catch(err){
+        if(err.name==='AbortError'){
+          status.textContent='共有がキャンセルされました。再度ボタンを押すか、下のリンクから保存できます。';
+        }else{
+          await triggerFallbackDownload(targets);
+        }
+      }
+    }else{
+      // PC等の場合：ワンクリックで直接ダウンロード
+      await triggerFallbackDownload(targets);
+    }
+  }catch(e){
+    status.textContent='書き出しに失敗しました。画像を入れ直してお試しください。';
+  }finally{
+    busy=false;
+    updateButtons();
+  }
+}
+
 dlAll.onclick=()=>downloadTargets(editors.filter(s=>s.img));
 dlTab.onclick=()=>downloadTargets(editors.filter(s=>s.id==='tab'&&s.img));
 dlMain.onclick=()=>downloadTargets(editors.filter(s=>s.id==='main'&&s.img));
 </script></body></html>
+```[cite: 1]
